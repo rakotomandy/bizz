@@ -1,0 +1,82 @@
+body{
+    background: #cfcaca35;
+}
+.section2{
+    position: relative;
+    margin-top: 500px;
+    background-color: rgba(128, 128, 128, 0.189);
+    border-radius: 20px;
+    margin-left: 130px;
+    margin-right: 100px;
+    height: 600px;
+    padding: 100px 40px 10px 40px;
+}
+
+.section2 .bestService{
+    display: flex;
+    justify-content: space-between;
+}
+
+.case1{
+    width: 50%;
+}
+
+.case1 h1{
+    opacity: 0.2;
+    color: hsla(120, 100%, 25%, 0.241);
+    font-size: 52px;
+}
+
+.case1 p{
+    position: absolute;
+    color: green;
+    top:110px;
+    left: 40px;
+    font-size: 32px;
+}
+
+.case1 div{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.case2{
+    width: 40%;
+    line-height: 2rem;
+    margin-left: 0;
+}
+
+.card{
+    display: flex;
+    position: absolute;
+    top:300px;
+    justify-content: space-around;
+    margin-right: 40px;
+    gap: 30px;
+    flex-wrap: nowrap;
+}
+
+.card div:hover img{
+    transform: rotateY(180deg);
+}
+
+.card div{
+    border-radius: 20px;
+    background-color: white;
+    padding: 50px;
+    height: 400px;
+}
+
+.card a{
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: block;
+}
+
+.card p{
+    line-height: 2.5rem;
+}

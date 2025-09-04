@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion</title>
+    <link rel="stylesheet" href="all.css" />
+    <style>
+      .accordion {
+        max-height: 20px;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        cursor: pointer;
+        width: 200px;
+        background-color: aqua;
+        margin-bottom: 5px;
+      }
+
+      .accordionToggle {
+        background-color: blue;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 4px;
+      }
+
+      .accordionToggle a:hover {
+        background: #150f0f;
+      }
+      .accordionToggle a {
+        display: block;
+        padding: 10px;
+        text-decoration: none;
+        color: white;
+      }
+
+      .accordion.open {
+        max-height: 500px;
+      }
+    </style>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const showAccordion = document.querySelectorAll(".accordion");
+        const btn = document.querySelectorAll("button");
+        btn.forEach((item) => {
+          item.addEventListener("click", function () {
+            item.parentElement.classList.toggle("open");
+            if (item.parentElement.classList.contains("open")) {
+              this.innerHTML = `
+          <i class="fa-solid fa-minus"></i>
+            `;
+            } else {
+              this.innerHTML = `
+          <i class="fa-solid fa-plus"></i>
+            `;
+            }
+          });
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <div class="accordion">
+      HOME
+      <button>
+        <i class="fa-solid fa-plus"></i>
+      </button>
+
+      <div class="accordionToggle">
+        <a href="index.html" target="_blank">home</a>
+        <a>home</a>
+        <a>home</a>
+        <a>home</a>
+      </div>
+    </div>
+    <div class="accordion">
+      HOME
+      <button>
+        <i class="fa-solid fa-plus"></i>
+      </button>
+
+      <div class="accordionToggle">
+        <a href="index.html" target="_blank">home</a>
+        <a>home</a>
+        <a>home</a>
+        <a>home</a>
+      </div>
+    </div>
+    <div class="accordion">
+      HOME
+      <button>
+        <i class="fa-solid fa-plus"></i>
+      </button>
+
+      <div class="accordionToggle">
+        <a href="index.html" target="_blank">home</a>
+        <a>home</a>
+        <a>home</a>
+        <a>home</a>
+      </div>
+    </div>
+    <div class="accordion">
+      HOME
+      <button>
+        <i class="fa-solid fa-plus"></i>
+      </button>
+
+      <div class="accordionToggle">
+        <a href="index.html" target="_blank">home</a>
+        <a>home</a>
+        <a>home</a>
+        <a>home</a>
+      </div>
+    </div>
+    <div class="accordion">
+      HOME
+      <button>
+        <i class="fa-solid fa-plus"></i>
+      </button>
+
+      <div class="accordionToggle">
+        <a href="index.html" target="_blank">home</a>
+        <a>home</a>
+        <a>home</a>
+        <a>home</a>
+      </div>
+    </div>
+
+    <script src="all.js"></script>
+  </body>
+</html>

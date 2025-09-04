@@ -1,0 +1,99 @@
+.section1 {
+    position: relative;
+    animation-name: paddingSection;
+    animation-timing-function: ease;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.section1 div {
+    font-size: 95px;
+}
+
+@keyframes paddingSection {
+    from {
+        padding: 150px 100px 0 140px;
+    }
+
+    to {
+        padding: 130px 100px 0 100px;
+    }
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: skew(50deg);
+        font-size: 80px;
+        margin-right: 20px;
+    }
+
+    to {
+        opacity: 1;
+        transform: skew(0deg);
+        font-size: 95px;
+        margin-right: 10px;
+    }
+}
+
+.section1 div:not(:nth-child(1)) {
+    display: inline-block;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.section1 div:nth-child(1) {
+    animation: show 1s ease;
+    animation-fill-mode: forwards;
+}
+
+.section1 div:nth-child(2) {
+    animation: show 2s ease;
+    animation-fill-mode: forwards;
+}
+
+.section1 div:nth-child(3) {
+    animation: show 3s ease;
+    animation-fill-mode: forwards;
+}
+
+.section1 div:nth-child(4) {
+    animation: show 4s ease;
+    animation-fill-mode: forwards;
+}
+
+.hero1 {
+    position: absolute;
+    top: 130px;
+    left: 190px;
+    z-index: -1;
+    width: 80%;
+}
+
+.section1 a {
+    display: block;
+    position: relative;
+    top: 120px;
+    left: 0;
+    width: 200px;
+}
+
+.section1 a span {
+    position: absolute;
+    top: 85px;
+    left: 90px;
+}
+
+.turn {
+    animation: turn infinite 10s linear;
+}
+
+@keyframes turn {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(180deg);
+    }
+}
